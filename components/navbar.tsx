@@ -80,12 +80,17 @@ export default function Navbar() {
                   Login
                 </Button>
               </Link>
-              <Link href="/signup" id="navbar-signup-link">
+              <Link
+                href="https://forms.gle/QXEgmkZHgFphAyBm6"
+                target="_blank"
+                rel="noopener noreferrer"
+                id="navbar-signup-link"
+              >
                 <Button
                   size="sm"
                   className="btn-primary text-white border-0 cursor-pointer px-5 shadow-md shadow-blue-200"
                 >
-                  Get Started
+                  Join the Waitlist
                 </Button>
               </Link>
             </>
@@ -151,9 +156,14 @@ export default function Navbar() {
                     Login
                   </Button>
                 </Link>
-                <Link href="/signup" id="mobile-signup-link">
+                <Link
+                  href="https://forms.gle/QXEgmkZHgFphAyBm6"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  id="mobile-signup-link"
+                >
                   <Button className="w-full btn-primary text-white border-0">
-                    Get Started
+                    Join the Waitlist
                   </Button>
                 </Link>
               </div>

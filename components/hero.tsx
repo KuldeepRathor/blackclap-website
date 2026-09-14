@@ -83,13 +83,18 @@ export default function Hero() {
           animate="visible"
           className="flex flex-col sm:flex-row items-center justify-center gap-4"
         >
-          <Link href="/signup" id="hero-get-started-btn">
+          <Link
+            href="https://forms.gle/QXEgmkZHgFphAyBm6"
+            target="_blank"
+            rel="noopener noreferrer"
+            id="hero-get-started-btn"
+          >
             <motion.div whileHover={{ scale: 1.04 }} whileTap={{ scale: 0.97 }}>
               <Button
                 size="lg"
                 className="btn-primary text-white border-0 px-8 h-12 text-base font-semibold rounded-xl cursor-pointer group shadow-lg shadow-blue-200"
               >
-                Get Started
+                Join the Waitlist
                 <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
               </Button>
             </motion.div>
