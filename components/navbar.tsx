@@ -19,6 +19,9 @@ export default function Navbar() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
+  // The admin panel has its own chrome. (After all hooks, so hook order holds.)
+  if (pathname.startsWith("/admin")) return null;
+
   const isAuth = pathname === "/login" || pathname === "/signup";
   const isHome = pathname === "/";
 
